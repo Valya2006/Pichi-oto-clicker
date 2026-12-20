@@ -1,4 +1,4 @@
 # Pichi-oto-clicker
 Мой первый проект-кликер
 
-<img src="demo.gif" alt="Демо" width="600">
+<img src="Запись-2026-12-20-100018.gif" alt="Демо" width="600">
